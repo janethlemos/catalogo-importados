@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Catálogo de Importados</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Catálogo interativo de produtos importados com preços em € e R$.">
+</head>
+<body>
+  <header class="container">
+    <h1>Catálogo de Importados</h1>
+    <div class="toolbar">
+      <label class="rate">
+        Cotação €→R$:
+        <input id="rateInput" type="number" min="0" step="0.01" value="6.00" />
+      </label>
+      <input id="searchInput" type="search" placeholder="Buscar por nome ou marca..." />
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="grid" class="grid"></div>
+    <template id="cardTpl">
+      <article class="card">
+        <div class="thumb">
+          <img alt="" loading="lazy" />
+        </div>
+        <div class="info">
+          <h2 class="name"></h2>
+          <p class="brand"></p>
+          <p class="desc"></p>
+          <div class="prices">
+            <span class="eur"></span>
+            <span class="brl"></span>
+          </div>
+        </div>
+      </article>
+    </template>
+  </main>
+
+  <footer class="container">
+    <p style="opacity:.7">Dica: ajuste a cotação para atualizar automaticamente os valores em R$.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Sérum Facial Vitamina C 30ml",
+    "brand": "Marca X",
+    "desc": "Antioxidante para rotina de skincare.",
+    "image": "images/placeholder.png",
+    "price_eur": 24.9
+  },
+  {
+    "name": "Headphones Bluetooth",
+    "brand": "Marca Y",
+    "desc": "Cancelamento de ruído e 30h de bateria.",
+    "image": "images/placeholder.png",
+    "price_eur": 89.0
+  },
+  {
+    "name": "Chocolate Belga 70% 100g",
+    "brand": "Marca Z",
+    "desc": "Amargo, sem glúten.",
+    "image": "images/placeholder.png",
+    "price_eur": 3.5
+  }
+]
